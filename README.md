@@ -18,8 +18,8 @@ Most of my current work lives in private repositories. Here's what it covers:
 |---|---|---|
 | **Abjad** | Arabic and Quran learning platform for children: seven letter games, printable handwriting worksheets, a Quran reader with verse-by-verse recitation sync and a memorization tracker. | React 19 · TypeScript · Vite · Tailwind CSS · PostgreSQL |
 | **Logistics** | A complete delivery and logistics system for a parcel delivery company: a .NET API for orders, routes, drivers, dealers and live tracking, with a WPF admin app and a public website, plus a browser-based delivery platform for admin, warehouse, drivers and customer tracking links. The platform runs as a WordPress plugin or standalone. | .NET 8 · ASP.NET Core · CQRS · Event sourcing · Redis · JWT · WPF · Next.js · PHP 8 · MySQL · WordPress · Docker |
-| **BayBoard** | A split smart keyboard with ceramic keycaps, trackball, displays, NFC and a built-in power bank. Designed and printed from scratch. | ESP32-S3 / C6 · OpenSCAD · 3D printing |
-| **KomplettPizza** | Website for a pizza restaurant: a full digital menu with 80+ dishes, sizes, prices and allergen labels, an image carousel and a contact dialog. [Live site](https://komplettpizza.vercel.app/) | Next.js 16 · React 19 · TypeScript · Tailwind CSS · Headless UI |
+| **BayBoard** *(in progress)* | A split smart keyboard with ceramic keycaps, trackball, haptic knob, two displays, NFC and a built-in power bank. Designed and printed from scratch. | ESP32-S3 / C6 · STM32 · ESP-IDF / FreeRTOS · OpenSCAD · 3D printing |
+| **Restaurants** | Websites for local restaurants: fast, mobile-friendly and menu-first, with sizes, prices and allergen labels for every dish, photo carousels and easy contact. [Live example](https://komplettpizza.vercel.app/) | Next.js 16 · React 19 · TypeScript · Tailwind CSS · Headless UI |
 
 ---
 
