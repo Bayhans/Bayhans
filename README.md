@@ -2,7 +2,7 @@
 
 Full-stack developer. I build web platforms end to end, from database and API to the interface people use every day, and I like products that serve real communities.
 
-- 🧩 **Frontend:** React, Next.js and TypeScript, with multilingual and right-to-left (Arabic) interfaces
+- 🧩 **Frontend:** React, Next.js and TypeScript, styled with Tailwind CSS
 - ⚙️ **Backend:** .NET APIs with CQRS and event sourcing, PHP/MySQL platforms, PostgreSQL
 - 🔧 **Hardware on the side:** ESP32 firmware, OpenSCAD and 3D-printed enclosures
 
@@ -16,11 +16,10 @@ Most of my current work lives in private repositories. Here's what it covers:
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Abjad** | Arabic and Quran learning platform for children: seven letter games, printable handwriting worksheets, a Quran reader with verse-by-verse recitation sync and a memorization tracker. Interface in Arabic (RTL), Norwegian and English. | React 19 · TypeScript · Vite · Tailwind CSS · PostgreSQL |
-| **Logistics API** | Backend for a parcel delivery company: orders, routes, drivers, dealers and live tracking, with a WPF admin app and a public website. | .NET 8 · ASP.NET Core · CQRS · Event sourcing · Redis · JWT · WPF · Next.js |
-| **Delivery platform** | Browser-based delivery management: admin and warehouse, a driver app on the phone, and customer tracking links. Runs as a WordPress plugin or standalone, with self-applying database migrations. | PHP 8 · MySQL · WordPress · Docker |
+| **Abjad** | Arabic and Quran learning platform for children: seven letter games, printable handwriting worksheets, a Quran reader with verse-by-verse recitation sync and a memorization tracker. | React 19 · TypeScript · Vite · Tailwind CSS · PostgreSQL |
+| **Logistics** | A complete delivery and logistics system for a parcel delivery company: a .NET API for orders, routes, drivers, dealers and live tracking, with a WPF admin app and a public website, plus a browser-based delivery platform for admin, warehouse, drivers and customer tracking links. The platform runs as a WordPress plugin or standalone. | .NET 8 · ASP.NET Core · CQRS · Event sourcing · Redis · JWT · WPF · Next.js · PHP 8 · MySQL · WordPress · Docker |
 | **BayBoard** | A split smart keyboard with ceramic keycaps, trackball, displays, NFC and a built-in power bank. Designed and printed from scratch. | ESP32-S3 / C6 · OpenSCAD · 3D printing |
-| **Community website** | Website for a local mosque, including prayer times. | Next.js · TypeScript · Tailwind CSS |
+| **KomplettPizza** | Website for a pizza restaurant: a full digital menu with 80+ dishes, sizes, prices and allergen labels, an image carousel and a contact dialog. [Live site](https://komplettpizza.vercel.app/) | Next.js 16 · React 19 · TypeScript · Tailwind CSS · Headless UI |
 
 ---
 
