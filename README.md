@@ -1,12 +1,12 @@
 ## Hi, I'm Bayan 👋
 
-Full-stack developer. I build web platforms end to end, from database and API to the interface people use every day, and I like products that serve real communities.
+Freelance full-stack developer. I build web platforms end to end, from database and API to the interface people use every day, and I like products that serve real communities.
 
 - 🧩 **Frontend:** React, Next.js and TypeScript, styled with Tailwind CSS
 - ⚙️ **Backend:** .NET APIs with CQRS and event sourcing, PHP/MySQL platforms, PostgreSQL
-- 🔧 **Hardware on the side:** ESP32 firmware, OpenSCAD and 3D-printed enclosures
+- 🔧 **Hardware on the side:** ESP32 and STM32 firmware, OpenSCAD and 3D-printed enclosures
 
-🌐 **Portfolio:** [bayhans.github.io/portfolio](https://bayhans.github.io/portfolio/)
+🌐 **Portfolio:** [bayhans.github.io/portfolio](https://bayhans.github.io/portfolio/) · 🇳🇴 [Norsk versjon](https://bayhans.github.io/portfolio/no/)
 
 ---
 
@@ -16,7 +16,7 @@ Most of my current work lives in private repositories. Here's what it covers:
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Abjad** | Arabic and Quran learning platform for children: seven letter games, printable handwriting worksheets, a Quran reader with verse-by-verse recitation sync and a memorization tracker. | React 19 · TypeScript · Vite · Tailwind CSS · PostgreSQL |
+| **Abjad** *(in progress)* | Arabic and Quran learning platform for children: seven letter games, printable handwriting worksheets, a Quran reader with verse-by-verse recitation sync and a memorization tracker. | React 19 · TypeScript · Vite · Tailwind CSS · PostgreSQL |
 | **Logistics** | A complete delivery and logistics system for a parcel delivery company: a .NET API for orders, routes, drivers, dealers and live tracking, with a WPF admin app and a public website, plus a browser-based delivery platform for admin, warehouse, drivers and customer tracking links. The platform runs as a WordPress plugin or standalone. | .NET 8 · ASP.NET Core · CQRS · Event sourcing · Redis · JWT · WPF · Next.js · PHP 8 · MySQL · WordPress · Docker |
 | **BayBoard** *(in progress)* | A split smart keyboard with ceramic keycaps, trackball, haptic knob, two displays, NFC and a built-in power bank. Designed and printed from scratch. | ESP32-S3 / C6 · STM32 · ESP-IDF / FreeRTOS · OpenSCAD · 3D printing |
 | **Restaurants** | Websites for local restaurants: fast, mobile-friendly and menu-first, with sizes, prices and allergen labels for every dish, photo carousels and easy contact. [Live example](https://komplettpizza.vercel.app/) | Next.js 16 · React 19 · TypeScript · Tailwind CSS · Headless UI |
@@ -55,4 +55,4 @@ Most of my current work lives in private repositories. Here's what it covers:
 
 ### 📫 Get in touch
 
-Open to collaboration and new projects. The best way to reach me is through my [portfolio](https://bayhans.github.io/portfolio/).
+Open to freelance projects and to joining a team. Email me at [contact.bayan.alg@gmail.com](mailto:contact.bayan.alg@gmail.com), or see my [portfolio](https://bayhans.github.io/portfolio/) ([på norsk](https://bayhans.github.io/portfolio/no/)).
