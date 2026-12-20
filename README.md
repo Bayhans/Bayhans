@@ -6,7 +6,7 @@ Freelance full-stack developer. I build web platforms end to end, from database 
 - ⚙️ **Backend:** .NET APIs with CQRS and event sourcing, PHP/MySQL platforms, PostgreSQL
 - 🔧 **Hardware on the side:** ESP32 and STM32 firmware, OpenSCAD and 3D-printed enclosures
 
-🌐 **Portfolio:** [bayhans.github.io/portfolio](https://bayhans.github.io/portfolio/) · 🇳🇴 [Norsk](https://bayhans.github.io/portfolio/no/) · 🇸🇦 [العربية](https://bayhans.github.io/portfolio/ar/)
+🌐 **Portfolio:** [bayhans.github.io/portfolio](https://bayhans.github.io/portfolio/) · 🇳🇴 [Norsk versjon](https://bayhans.github.io/portfolio/no/)
 
 ---
 
@@ -62,4 +62,4 @@ Most of my current work lives in private repositories. Here's what it covers:
 
 ### 📫 Get in touch
 
-Open to freelance projects and to joining a team. Email me at [contact.bayan.alg@gmail.com](mailto:contact.bayan.alg@gmail.com), or see my [portfolio](https://bayhans.github.io/portfolio/) ([på norsk](https://bayhans.github.io/portfolio/no/) · [بالعربية](https://bayhans.github.io/portfolio/ar/)).
+Open to freelance projects and to joining a team. Email me at [contact.bayan.alg@gmail.com](mailto:contact.bayan.alg@gmail.com), or see my [portfolio](https://bayhans.github.io/portfolio/) ([på norsk](https://bayhans.github.io/portfolio/no/)).
